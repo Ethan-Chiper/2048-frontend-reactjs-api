@@ -1,0 +1,44 @@
+.board {
+  display: inline-block;
+  background: #bbada0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  margin: 5px;
+  background: #cdc1b4;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 60px;
+  text-align: center;
+  border-radius: 3px;
+}
+
+.cell-0 { background: #cdc1b4; }
+.cell-2 { background: #eee4da; }
+.cell-4 { background: #ede0c8; }
+.cell-8 { background: #f2b179; }
+.cell-16 { background: #f59563; }
+.cell-32 { background: #f67c5f; }
+.cell-64 { background: #f65e3b; }
+.cell-128 { background: #edcf72; }
+.cell-256 { background: #edcc61; }
+.cell-512 { background: #edc850; }
+.cell-1024 { background: #edc53f; }
+.cell-2048 { background: #edc22e; }
+
+.controls {
+  margin-top: 15px;
+}
+.controls button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+}
